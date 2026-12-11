@@ -45,8 +45,8 @@
   // facts in puck-worker/src/knowledge.js). Quips reference them as {papers},
   // {papersWord}, {PapersWord}, {PAPERSWORD}, {papersLessOne} and {convos}.
   const FACTS = {
-    papers: 47,               // numbered journal articles on research.html
-    papersWord: 'forty-seven',
+    papers: 49,               // numbered journal articles on research.html
+    papersWord: 'forty-nine',
     convos: '150,000',        // DebunkBot conversations, per index.html
   };
 
